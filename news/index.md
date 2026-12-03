@@ -1,5 +1,10 @@
 # Changelog
 
+## phrdwRdata 1.7.0
+
+- Update `TB Client` dataset to include `year_arrived_in_canada` per
+  user request.
+
 ## phrdwRdata 1.6.0
 
 - For
@@ -27,7 +32,7 @@
 
 - Update `TB Client` dataset to use new correct field
   `immigration_arrival_date_accurate_partial_code` replacing
-  `year_arrive_in_canada` (rename to `date_arrival_partial_code`).
+  `year_arrived_in_canada` (rename to `date_arrival_partial_code`).
 
 ## phrdwRdata 1.4.0
 
