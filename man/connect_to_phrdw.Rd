@@ -86,7 +86,7 @@ more readable.
 
 For now, PHRDW data architecture is either data warehouse/relational
 table or  data cubes, depending on which mart. Connection to data
-warehouse returns an \code{\link[odbc:dbConnect-OdbcDriver-method]{odbc::dbConnect()}} connection object, whereas
+warehouse returns an \code{\link[odbc:dbConnect]{odbc::dbConnect()}} connection object, whereas
 connection to data cube returns an \code{OLAP_Conn} object, which is
 just a character string under the hood that will be executed by
 a back-end C routine.

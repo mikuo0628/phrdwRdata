@@ -193,7 +193,7 @@ Experimental support for common table expressions (CTEs). Defaults to
 \code{FALSE}.
 This is the equivalent of \code{pipe}, which in essence allows writing
 subqueries in the order in which they are evaluated. Supported in
-\code{\link[dplyr:explain]{dplyr::show_query()}}, \code{\link[dplyr:compute]{dplyr::compute()}}, and \code{\link[dplyr:compute]{dplyr::collect()}}. This
+\code{\link[dplyr:show_query]{dplyr::show_query()}}, \code{\link[dplyr:compute]{dplyr::compute()}}, and \code{\link[dplyr:collect]{dplyr::collect()}}. This
 is one of the ways to optimize SQL execution: using CTEs \code{WITH} instead of
 subqueries.}
 
@@ -254,7 +254,7 @@ more readable.
 
 For now, PHRDW data architecture is either data warehouse/relational
 table or  data cubes, depending on which mart. Connection to data
-warehouse returns an \code{\link[odbc:dbConnect-OdbcDriver-method]{odbc::dbConnect()}} connection object, whereas
+warehouse returns an \code{\link[odbc:dbConnect]{odbc::dbConnect()}} connection object, whereas
 connection to data cube returns an \code{OLAP_Conn} object, which is
 just a character string under the hood that will be executed by
 a back-end C routine.
