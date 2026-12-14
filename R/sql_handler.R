@@ -562,6 +562,8 @@ sql_handler <- function() {
               }
             )
 
+          if (is.null(df_temp)) df_temp <- dfs_views_renamed[[1]]
+
           # SELECTs (and rename with AS if needed)
           # TODO: is this necessary?
           df_temp %>%
