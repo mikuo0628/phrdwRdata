@@ -1,3 +1,7 @@
+# phrdwRdata 1.8.0
+
+* PBCCDC-246: Add `TB Medication` dataset.
+
 # phrdwRdata 1.7.0
 
 * Update `TB Client` dataset to include `year_arrived_in_canada` per
